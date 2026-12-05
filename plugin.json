@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "thoughtful-coding",
+  "version": "0.1.0",
+  "description": "Behavioral guidelines that help coding agents avoid common implementation mistakes.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Thoughtful Coding",
+        "shortDescription": "Think, simplify, change less",
+        "longDescription": "Behavioral guidelines for clearer assumptions, simpler solutions, focused code changes, and verifiable goals. Merge with project-specific instructions as needed. These guidelines bias toward caution over speed; use judgment for trivial tasks.",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "defaultPrompt": "Apply the Thoughtful Coding guidelines to this coding task."
+      }
+    }
+  }
+}

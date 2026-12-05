@@ -1,0 +1,20 @@
+{
+  "name": "thoughtful-coding",
+  "interface": {
+    "displayName": "Thoughtful Coding"
+  },
+  "plugins": [
+    {
+      "name": "thoughtful-coding",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mr-k-00/thoughtful-coding.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
